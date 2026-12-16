@@ -33,7 +33,7 @@
 
 Hey there! I'm **Kajal Pandey** — a curious learner who enjoys turning ideas into useful digital experiences.
 
-- 🎓 Computer Engineering Student
+- 🎓 MCA 2nd Year Student
 - 💻 Exploring Full Stack Development and the MERN ecosystem
 - 🌱 Learning modern frontend, backend and AI technologies
 - 🤝 Interested in open-source collaboration and meaningful projects
