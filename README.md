@@ -15,6 +15,11 @@ Full Stack Developer | Open Source Contributor | MERN Stack Enthusiast 🚀
 ---
 
 # 🌟 About Me
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="light_mode.svg" />
+  <img alt="kajalpa302005 GitHub profile" src="dark_mode.svg" />
+</picture>
 
 🚀 Passionate Full Stack Developer from India  
 💻 Exploring MERN Stack, Open Source & AI  
