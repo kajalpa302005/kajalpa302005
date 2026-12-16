@@ -1,307 +1,231 @@
+<!--
+  GitHub Profile README
+  Repository: kajalpa302005/kajalpa302005
+  Keep dark_mode.svg and light_mode.svg in the repository root.
+-->
+
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=28&pause=1000&color=00F7FF&center=true&vCenter=true&width=900&lines=Hi+👋,+I'm+Kajal+Pandey;Full+Stack+Developer;Open+Source+Contributor;MERN+Stack+Enthusiast;Learning+AI+%26+Web+Development;Building+Real+World+Projects+🚀" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A5ACD,50:2563EB,100:06B6D4&height=180&section=header&text=Kajal%20Pandey&fontSize=42&fontColor=ffffff&fontAlignY=35&animation=fadeIn" width="100%" alt="Kajal Pandey profile banner"/>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=kajalpa302005&label=Profile+Views&color=blueviolet&style=for-the-badge" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=23&pause=1000&color=8B9CFB&center=true&vCenter=true&width=850&lines=Computer+Engineering+Student;Aspiring+Full+Stack+Developer;Open+Source+Contributor;Exploring+MERN+%26+AI;Learning+%E2%80%A2+Building+%E2%80%A2+Evolving" alt="Typing introduction"/>
 </p>
 
-<h1 align="center">Hi 👋, I'm Kajal Pandey</h1>
-
-<h3 align="center">
-Full Stack Developer | Open Source Contributor | MERN Stack Enthusiast 🚀
-</h3>
+<p align="center">
+  <a href="https://github.com/kajalpa302005">
+    <img src="https://komarev.com/ghpvc/?username=kajalpa302005&label=PROFILE%20VIEWS&color=7C3AED&style=for-the-badge" alt="Profile views"/>
+  </a>
+  <a href="https://github.com/kajalpa302005?tab=followers">
+    <img src="https://img.shields.io/github/followers/kajalpa302005?label=FOLLOWERS&style=for-the-badge&color=2563EB" alt="GitHub followers"/>
+  </a>
+</p>
 
 ---
 
-# 🌟 About Me
+## ✦ About Me
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="light_mode.svg" />
-  <img alt="kajalpa302005 GitHub profile" src="dark_mode.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="light_mode.svg"/>
+  <img align="right" width="42%" src="dark_mode.svg" alt="Kajal's developer profile illustration"/>
 </picture>
 
-🚀 Passionate Full Stack Developer from India  
-💻 Exploring MERN Stack, Open Source & AI  
-🌱 Currently learning Advanced React.js & Backend Development  
-🎯 Goal: Become a Skilled Software Engineer & Open Source Contributor  
-⚡ Love building real-world projects and learning modern technologies  
+Hey there! I'm **Kajal Pandey** — a curious learner who enjoys turning ideas into useful digital experiences.
 
----
+- 🎓 Computer Engineering Student
+- 💻 Exploring Full Stack Development and the MERN ecosystem
+- 🌱 Learning modern frontend, backend and AI technologies
+- 🤝 Interested in open-source collaboration and meaningful projects
+- 🎨 I enjoy creative UI, problem-solving and experimenting with ideas
 
-# 🌐 Connect With Me
-
-<p align="center">
-
-<a href="https://www.linkedin.com/in/kajal-pandey-3014732ba/" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://github.com/kajalpa302005" target="_blank">
-<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="mailto:kajalpanday854@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://discordapp.com/users/kajalpandey0640" target="_blank">
-<img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"/>
-</a>
-
-</p>
-
----
----
-
-# 🚀 Open Source Contributions
-
-## 🌟 QuantNova - GSSoC 2026
-
-### ✅ Responsive Mobile Navigation Bar
-- Added a responsive mobile navigation bar for smaller screen devices
-- Implemented hamburger menu for mobile navigation
-- Improved responsive layout and mobile usability
-- Preserved existing dark UI theme and design consistency
-
-🔗 Pull Request:  
-https://github.com/yashvardhancse/QuantNova/pull/10
-
----
-
-# 🛠️ Tech Stack
+<br clear="right"/>
 
 <p align="center">
-
-<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white"/>
-
-<br>
-
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white"/>
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white"/>
-<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/>
-<img src="https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi"/>
-
-<br>
-
-<img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Firebase-ffca28?style=for-the-badge&logo=firebase&logoColor=black"/>
-<img src="https://img.shields.io/badge/Supabase-181818?style=for-the-badge&logo=supabase&logoColor=white"/>
-
-<br>
-
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white"/>
-<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white"/>
-
-<br>
-
-<img src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white"/>
-<img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white"/>
-<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white"/>
-<img src="https://img.shields.io/badge/Netlify-000000?style=for-the-badge&logo=netlify&logoColor=00C7B7"/>
-<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-<img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white"/>
-
-<br>
-
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/Matplotlib-ffffff?style=for-the-badge&logo=plotly&logoColor=black"/>
-<img src="https://img.shields.io/badge/scikit_learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
-
-<br>
-
-<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
-<img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=Canva&logoColor=white"/>
-<img src="https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white"/>
-<img src="https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godot-engine&logoColor=white"/>
-
-</p>
-
-
----
-
-# 📊 GitHub Stats
-
-<p align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=kajalpa302005&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img width="49%" src="https://streak-stats.demolab.com?user=kajalpa302005&theme=tokyonight&hide_border=true"/>
-
-</p>
-
-<p align="center">
-
-<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kajalpa302005&layout=compact&theme=tokyonight&hide_border=true"/>
-
+  <i>“Curious mind. Creative ideas. Consistent growth.”</i>
 </p>
 
 ---
 
-# 📈 GitHub Contribution Graph
+## 🌐 Connect With Me
 
 <p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kajalpa302005&theme=tokyo-night&hide_border=true&area=true"/>
+  <a href="https://www.linkedin.com/in/kajal-pandey-3014732ba/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/kajalpa302005">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="mailto:kajalpanday854@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://discordapp.com/users/kajalpandey0640">
+    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/>
+  </a>
 </p>
 
 ---
 
-# 🐍 Contribution Snake
+## 🚀 Open Source Contributions
+
+### 🌟 QuantNova — GirlScript Summer of Code 2026
+
+**Contribution: Responsive Mobile Navigation Bar**
+
+- Added a responsive navigation bar for smaller screens.
+- Implemented a hamburger menu for mobile navigation.
+- Improved layout responsiveness and mobile usability.
+- Maintained the existing dark UI and design consistency.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/kajalpa302005/kajalpa302005/output/github-contribution-grid-snake-dark.svg" alt="snake animation"/>
+  <a href="https://github.com/yashvardhancse/QuantNova/pull/10">
+    <img src="https://img.shields.io/badge/View%20Pull%20Request-181717?style=for-the-badge&logo=github&logoColor=white" alt="View QuantNova pull request"/>
+  </a>
 </p>
 
 ---
 
-# 🏆 GitHub Trophies
+## 🧰 Technologies & Tools
+
+<p align="center"><i>Technologies I have used, practised or am currently exploring.</i></p>
+
+<table align="center">
+  <tr>
+    <td align="center" width="160"><b>Languages</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=c,cpp,java,python,html,css,js,ts" alt="C, C++, Java, Python, HTML, CSS, JavaScript and TypeScript"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Frontend</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=react,nextjs,react,bootstrap,tailwind,vite" alt="React, Next.js, Bootstrap, Tailwind CSS and Vite"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Backend</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=nodejs,express,django,flask,fastapi" alt="Node.js, Express, Django, Flask and FastAPI"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Databases</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite,postgres,firebase,supabase" alt="MongoDB, MySQL, SQLite, PostgreSQL, Firebase and Supabase"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Tools & DevOps</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=git,github,githubactions,postman,docker,kubernetes,vercel,netlify" alt="Git, GitHub, GitHub Actions, Postman, Docker, Kubernetes, Vercel and Netlify"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Data & AI</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=numpy,pytorch,tensorflow" alt="NumPy, PyTorch and TensorFlow"/>
+      <br/>
+      <sub>Pandas • Matplotlib • scikit-learn</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Design & Creative</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=figma,blender,godot" alt="Figma, Blender and Godot"/>
+      <br/>
+      <sub>Canva</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 📊 GitHub Analytics
 
 <p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=kajalpa302005&theme=radical&row=1&column=8&margin-w=15&margin-h=15"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=kajalpa302005&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Kajal's GitHub statistics"/>
+  <img width="49%" src="https://streak-stats.demolab.com?user=kajalpa302005&theme=tokyonight&hide_border=true" alt="Kajal's GitHub contribution streak"/>
+</p>
+
+<p align="center">
+  <img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kajalpa302005&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used programming languages"/>
 </p>
 
 ---
 
-# ✍️ Random Dev Quote
+## 📈 Contribution Activity
 
 <p align="center">
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kajalpa302005&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub contribution activity graph"/>
+</p>
+
+## 🐍 Contribution Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kajalpa302005/kajalpa302005/output/github-contribution-grid-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kajalpa302005/kajalpa302005/output/github-contribution-grid-snake.svg"/>
+    <img src="https://raw.githubusercontent.com/kajalpa302005/kajalpa302005/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution snake"/>
+  </picture>
 </p>
 
 ---
 
-# 🚀 Featured Projects
+## 🚀 Featured Projects
 
-## ✅ Smart Task Manager
+> Replace the repository links below with the exact project repository URLs before publishing. The original code linked both projects to the profile homepage, so I have not guessed their repository names.
 
-Task management system with authentication and CRUD features.
+### ✅ Smart Task Manager
 
-### 🔹 Tech Used
-- Django
-- HTML/CSS
-- JavaScript
-- SQLite
+A task management application with authentication and CRUD functionality.
 
-🔗 Repository:  
-<a href="https://github.com/kajalpa302005" target="_blank">View Project</a>
+**Tech used:** Django · HTML · CSS · JavaScript · SQLite
 
----
+🔗 **Repository:** `Add your Smart Task Manager repository URL`
 
-## 🛒 Supermarket Vegetable App
+### 🛒 Supermarket Vegetable App
 
-Python-based application for managing vegetable inventory.
+A Python-based application for managing vegetable inventory.
 
-### 🔹 Features
-- Add / Remove Vegetables
-- Search Functionality
-- Inventory Management
-- Console-based Interface
+**Features**
+- Add and remove vegetables
+- Search functionality
+- Inventory management
+- Console-based interface
 
-🔗 Repository:  
-<a href="https://github.com/kajalpa302005" target="_blank">View Project</a>
+**Tech used:** Python
+
+🔗 **Repository:** `Add your Supermarket Vegetable App repository URL`
 
 ---
 
-# 📌 Current Goals
+## 🌱 What I'm Working Towards
 
-- 🌱 Improve MERN Stack Skills  
-- 🤝 Contribute More to Open Source  
-- 🚀 Build Impactful Full Stack Projects  
-- 📚 Learn AI & Modern Web Technologies  
+- [ ] Strengthen full-stack development fundamentals
+- [ ] Build and deploy useful real-world projects
+- [ ] Make consistent, meaningful open-source contributions
+- [ ] Improve problem-solving and DSA skills
+- [ ] Explore AI and modern web technologies
+- [ ] Create a personal developer portfolio
 
 ---
 
-# ⚡ Fun Fact
-
-```txt
-Code • Learn • Build • Repeat 🚀
-```
----
-
-<h1 align="center">🚀 Next Level Growth Goals</h1>
+## ✨ A Little Reminder
 
 <p align="center">
-
-✅ Consistent commits daily <br>
-✅ Build and push real-world projects <br>
-✅ Create professional README files for projects <br>
-✅ Contribute to Open Source Projects & PRs <br>
-✅ Build a personal portfolio website later <br>
-✅ Improve problem-solving & DSA skills <br>
-✅ Learn advanced MERN Stack & Backend Development <br>
-✅ Explore AI & Modern Web Technologies
-
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=18&pause=1300&color=7C9CFF&center=true&vCenter=true&width=700&lines=Imagine+it.;Build+it.;Learn+from+it.;Make+it+better.+%F0%9F%9A%80" alt="Imagine, build, learn and improve"/>
 </p>
-
----
-
-# 👀 Profile Insights
 
 <p align="center">
-
-<img src="https://komarev.com/ghpvc/?username=kajalpa302005&label=Profile+Views&color=blueviolet&style=for-the-badge"/>
-
-<a href="https://github.com/kajalpa302005?tab=followers">
-<img src="https://img.shields.io/github/followers/kajalpa302005?label=Followers&style=for-the-badge&color=blue"/>
-</a>
-
+  <b>Code • Learn • Build • Evolve</b>
 </p>
-
----
-
-# 📋 Profile Summary
 
 <p align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kajalpa302005&theme=tokyonight"/>
+  Thanks for stopping by! If something here interests you, feel free to connect. 💜
 </p>
-
----
-
-# 📈 Activity Graph
 
 <p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kajalpa302005&theme=react-dark&hide_border=true"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A5ACD,50:2563EB,100:06B6D4&height=120&section=footer" width="100%" alt="Decorative gradient footer"/>
 </p>
 
----
-
-# 😂 Random Dev Joke
-
-<p align="center">
-<img src="https://readme-jokes.vercel.app/api?theme=tokyonight"/>
-</p>
-
----
-
-<p align="center">
-✨ Thanks for visiting my profile ✨
-</p>
-
-<h3 align="center">
-⭐ From <a href="https://github.com/kajalpa302005" target="_blank">Kajal Pandey</a> ⭐
-</h3>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,100:8A2BE2&height=120&section=footer"/>
-</p>
 
